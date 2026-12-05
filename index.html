@@ -23,7 +23,7 @@
                 Prospective <strong>B.Sc. Mechanical Engineering (Maschinenbau)</strong> Student at <strong>RWTH Aachen University</strong> (Intake Winter Semester 2027/28).
             </p>
             <p class="bio">
-                Focused on engineering design fundamentals, ISO/DIN technical drafting (<em>Technisches Zeichnen</em>), and parametric CAD modeling.
+                Focused on engineering design fundamentals, ISO/DIN technical drafting (<em>Technisches Zeichnen</em>), computer vision tools for CAD, and parametric modeling.
             </p>
         </header>
 
@@ -34,13 +34,41 @@
             <h2 class="section-title">01. Engineering Projects</h2>
             
             <div class="project-grid">
-                <!-- Project 1: Completed Drawings -->
+                <!-- Project 1: Sketch2CAD Web App & Engine -->
                 <article class="project-card featured">
                     <div class="project-img-wrapper">
-                        <!-- Khi nào có ảnh chụp màn hình bản vẽ, bạn đặt tên là drawing-preview.jpg trong thư mục assets/ -->
+                        <img src="assets/sketch2cad-preview.jpg" alt="Sketch2CAD Engine Output" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="img-placeholder" style="display: none;">
+                            <span>[FIG 1.0: SKETCH2CAD COMPUTER VISION ENGINE]</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="tag-highlight">LIVE WEB APP // PYTHON &amp; OPENCV</span>
+                            <span class="tag">2026</span>
+                        </div>
+                        <h3>Sketch2CAD — Hand-Sketch to Technical Drawing Engine</h3>
+                        <p class="project-desc">
+                            Open-source computer vision pipeline that converts photos of hand-drawn geometric sketches into standardized 2D technical drawings (PNG/PDF) with automatic dimensioning and title blocks. Deployed serverless via WebAssembly (Pyodide).
+                        </p>
+                        <ul class="specs-list">
+                            <li><strong>Core Stack:</strong> Python, OpenCV, NumPy, Matplotlib, Pydantic</li>
+                            <li><strong>Engineering &amp; CI:</strong> Automated pytest suite via GitHub Actions</li>
+                            <li><strong>Deployment:</strong> Serverless Browser Execution (GitHub Pages)</li>
+                        </ul>
+                        <div class="project-actions" style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="https://github.io" target="_blank" rel="noopener" class="btn-primary">Launch Web App &nearr;</a>
+                            <a href="https://github.com" target="_blank" rel="noopener" class="btn-outline">Source Code &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Completed Drawings -->
+                <article class="project-card">
+                    <div class="project-img-wrapper">
                         <img src="assets/drawing-preview.jpg" alt="ISO/DIN Orthographic Projection" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                         <div class="img-placeholder" style="display: none;">
-                            <span>[FIG 1.0: ISO/DIN 3-VIEW ORTHOGRAPHIC DRAWING]</span>
+                            <span>[FIG 2.0: ISO/DIN 3-VIEW ORTHOGRAPHIC DRAWING]</span>
                         </div>
                     </div>
                     <div class="project-content">
@@ -63,12 +91,12 @@
                     </div>
                 </article>
 
-                <!-- Project 2: Upcoming Laptop Stand -->
+                <!-- Project 3: Upcoming Laptop Stand -->
                 <article class="project-card">
                     <div class="project-img-wrapper">
                         <img src="assets/laptop-stand-preview.jpg" alt="Laptop Stand CAD Concept" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                         <div class="img-placeholder" style="display: none;">
-                            <span>[FIG 2.0: LAPTOP STAND — CAD &amp; 3D PRINT IN PREPARATION]</span>
+                            <span>[FIG 3.0: LAPTOP STAND — CAD &amp; 3D PRINT IN PREPARATION]</span>
                         </div>
                     </div>
                     <div class="project-content">
@@ -127,45 +155,3 @@
                             <div class="timeline-body">
                                 <h4>Studienbrücke &amp; HM4MINT</h4>
                                 <p class="institution">Goethe-Institut / RWTH Aachen Preparation Track</p>
-                                <p>Intensive STEM preparation (Higher Mathematics via HM4MINT, Physics) and German academic language track.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Technical Skills -->
-                <div class="col-side">
-                    <h3 class="subsection-title">Technical Competencies</h3>
-                    
-                    <div class="skill-group">
-                        <h4>CAD &amp; Drafting</h4>
-                        <p>AutoCAD (2D Drafting), 3-View Orthographic Projection, ISO/DIN Standards.</p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h4>Manufacturing &amp; Prototyping</h4>
-                        <p>Basic Workshop Metalworking, FDM 3D Printing Preparation (In Progress).</p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h4>Programming &amp; Tools</h4>
-                        <p>Python (Parametric Geometry, PDF/HTML Export), Git &amp; GitHub.</p>
-                    </div>
-
-                    <div class="skill-group">
-                        <h4>Languages</h4>
-                        <p>Vietnamese (Native), German (B2/C1 Track – Studienbrücke), English (Technical Reading/Writing).</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FOOTER -->
-        <footer class="footer">
-            <p>&copy; 2026 Minh Quan &mdash; Hosted on GitHub Pages.</p>
-            <p class="mono-small">Last updated: December 2026</p>
-        </footer>
-    </div>
-
-</body>
-</html>
