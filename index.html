@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minh Quan | Mechanical Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <!-- 1. HEADER -->
+        <header class="header">
+            <div class="header-top">
+                <span class="badge">PORTFOLIO // ENGINEERING DOCUMENTATION</span>
+                <a href="https://github.com" target="_blank" rel="noopener" class="btn-outline">GitHub Profile &nearr;</a>
+            </div>
+            <h1>Minh Quan</h1>
+            <p class="subtitle">
+                Prospective <strong>B.Sc. Mechanical Engineering (Maschinenbau)</strong> Student at <strong>RWTH Aachen University</strong> (Intake Winter Semester 2027/28).
+            </p>
+            <p class="bio">
+                Focused on engineering design, ISO/DIN technical drafting (<em>Technisches Zeichnen</em>), and hands-on metalworking manufacturing processes.
+            </p>
+        </header>
+
+        <hr class="divider">
+
+        <!-- 2. PROJECTS SHOWCASE -->
+        <section id="projects" class="section">
+            <h2 class="section-title">01. Selected Engineering Projects</h2>
+            
+            <div class="project-grid">
+                <!-- Featured Project: Phone Stand -->
+                <article class="project-card featured">
+                    <div class="project-img-wrapper">
+                        <!-- Thay đường dẫn src bằng ảnh chụp sản phẩm/bản vẽ của bạn trong thư mục assets/ -->
+                        <img src="assets/phone-stand-preview.jpg" alt="Phone Stand Manufacturing Technical View" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="img-placeholder" style="display: none;">
+                            <span>[FIG 1.0: PHONE STAND CAD &amp; WORKSHOP PIECE]</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="tag-highlight">FEATURED PROJECT</span>
+                            <span class="tag">2026</span>
+                        </div>
+                        <h3>Phone Stand Manufacturing Project</h3>
+                        <p class="project-desc">
+                            End-to-end product realization from initial concept and 2D/3D technical documentation to physical fabrication in a mechanical workshop (<em>Metallwerkstatt</em>). Includes tolerance specification, sheet metal/block machining, surface finishing, and quality inspection.
+                        </p>
+                        <ul class="specs-list">
+                            <li><strong>Processes:</strong> Sawing, Filing, Drilling, Bending, Deburring</li>
+                            <li><strong>Standards:</strong> DIN ISO 2768-m (General Tolerances)</li>
+                            <li><strong>Tools:</strong> AutoCAD, Manual Workshop Machinery, Vernier Caliper</li>
+                        </ul>
+                        <div class="project-actions">
+                            <!-- Cập nhật tên repo thực tế của dự án này nếu có -->
+                            <a href="https://github.com" target="_blank" rel="noopener" class="btn-primary">View Documentation &amp; Repo &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Technical Drawing & Python -->
+                <article class="project-card">
+                    <div class="project-img-wrapper">
+                        <!-- Thay đường dẫn src bằng ảnh bản vẽ 3 hình chiếu của bạn -->
+                        <img src="assets/technical-drawing-preview.jpg" alt="ISO/DIN Orthographic Projection" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="img-placeholder" style="display: none;">
+                            <span>[FIG 2.0: ISO/DIN 3-VIEW ORTHOGRAPHIC PROJECTION]</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="tag">CAD &amp; AUTOMATION</span>
+                            <span class="tag">2026</span>
+                        </div>
+                        <h3>Technical Drawing &amp; Parametric CAD Practice</h3>
+                        <p class="project-desc">
+                            Systematic exercises in 3-view orthographic projections (<em>Dreitafelprojektion</em>), sectional views, and dimensioning compliant with ISO/DIN standards. Reconstructed programmatically using Python scripts to automate geometry generation and export vector PDF/HTML sheets.
+                        </p>
+                        <ul class="specs-list">
+                            <li><strong>Standards:</strong> ISO 128, DIN 406 (Dimensioning)</li>
+                            <li><strong>Stack:</strong> AutoCAD, Python (Matplotlib / ezdxf / SVG)</li>
+                            <li><strong>Output:</strong> Standardized Technical Sheets (PDF / HTML)</li>
+                        </ul>
+                        <div class="project-actions">
+                            <a href="https://github.com" target="_blank" rel="noopener" class="btn-primary">View Repository &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- 3. SKILLS & EDUCATION TIMELINE -->
+        <section id="timeline" class="section">
+            <h2 class="section-title">02. Education &amp; Technical Preparation</h2>
+            
+            <div class="two-col">
+                <!-- Timeline -->
+                <div class="col-main">
+                    <h3 class="subsection-title">Academic &amp; Practical Timeline</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">09/2027 (Target)</span>
+                            <div class="timeline-body">
+                                <h4>B.Sc. Mechanical Engineering (Maschinenbau)</h4>
+                                <p class="institution">RWTH Aachen University, Germany</p>
+                                <p>Planned enrollment focusing on fundamentals of engineering mechanics, thermodynamics, and machine design.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">2026 – 12/2026</span>
+                            <div class="timeline-body">
+                                <h4>Mechanical Workshop Internship (Grundpraktikum)</h4>
+                                <p class="institution">Metalworking &amp; Fabrication Workshop</p>
+                                <p>Hands-on training in manual and machine material processing, reading technical blueprints, and precision measurement.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Ongoing – 2027</span>
+                            <div class="timeline-body">
+                                <h4>Studienbrücke &amp; HM4MINT</h4>
+                                <p class="institution">Goethe-Institut / RWTH Aachen Preparation Track</p>
+                                <p>Intensive STEM preparation (Higher Mathematics via HM4MINT, Physics) and German academic language proficiency (TestDaF/DSH track).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="col-side">
+                    <h3 class="subsection-title">Technical Competencies</h3>
+                    
+                    <div class="skill-group">
+                        <h4>CAD &amp; Drafting</h4>
+                        <p>AutoCAD (2D Drafting), Orthographic Projection, Sectional Views, ISO/DIN Standards.</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4>Workshop &amp; Manufacturing</h4>
+                        <p>Manual Metalworking, Drilling, Filing, Bending, Vernier Caliper &amp; Micrometer Metrology.</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4>Programming &amp; Tools</h4>
+                        <p>Python (Parametric Geometry, Data/Vector Export), Git &amp; GitHub, LaTeX / Markdown.</p>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4>Languages</h4>
+                        <p>Vietnamese (Native), German (B2/C1 Track – Studienbrücke), English (Technical Proficiency).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2026 Minh Quan &mdash; Hosted on GitHub Pages.</p>
+            <p class="mono-small">Last updated: December 2026</p>
+        </footer>
+    </div>
+
+</body>
+</html>
